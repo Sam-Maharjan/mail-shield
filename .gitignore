@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+parsing/__pycache__/
+parsing/dataset/
+parsing/parsed/
